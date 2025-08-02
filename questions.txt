@@ -1,0 +1,31 @@
+Je veux réserver un terrain
+Est-ce qu'il y a un terrain libre demain à 18h ?
+Peux-tu réserver un terrain pour samedi soir ?
+Je souhaite jouer ce soir, c'est possible ?
+Réserve-moi un terrain pour 5 personnes dimanche
+Y a-t-il un créneau disponible ce week-end ?
+Je veux réserver pour demain matin
+Peut-on jouer à 20h ce vendredi ?
+Je veux réserver un terrain de foot pour la semaine prochaine
+Est-ce que le terrain est libre à 19h ?
+Le terrain est-il disponible ce soir ?
+Y a-t-il des terrains libres demain ?
+Quels sont les créneaux disponibles samedi ?
+Est-ce que je peux réserver pour 21h ?
+Peux-tu me donner les horaires disponibles ?
+Quelle est la météo prévue pour demain ?
+Va-t-il pleuvoir samedi soir ?
+Est-ce qu'il fera beau ce week-end ?
+Peux-tu me donner la météo pour la réservation ?
+Combien coûte la réservation ?
+Quels sont les tarifs ?
+Y a-t-il des réductions pour les groupes ?
+Quels services sont inclus ?
+Comment annuler ma réservation ?
+Puis-je modifier l'heure de ma réservation ?
+J'ai un empêchement, comment faire ?
+Comment contacter le support ?
+Quels sont les moyens de paiement acceptés ?
+Puis-je réserver pour un groupe ?
+Est-ce que le terrain est couvert ?
+Quels équipements sont disponibles ? 

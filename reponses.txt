@@ -1,0 +1,20 @@
+Très bien, pour quelle date et quelle heure souhaitez-vous réserver le terrain ?
+Je vérifie la disponibilité pour la date et l'heure demandées. Pour combien de personnes souhaitez-vous réserver ?
+Le terrain est disponible à l'heure souhaitée. Voulez-vous confirmer la réservation ?
+Désolé, ce créneau n'est pas disponible. Voulez-vous choisir un autre horaire ?
+Voici les créneaux disponibles pour la date demandée : ...
+La météo prévue pour cette date est : ensoleillé/nuageux/pluvieux.
+Je regarde la météo pour la date de votre réservation...
+Le tarif dépend du créneau et du type de terrain. Voulez-vous plus de détails ?
+Les tarifs sont affichés sur notre site. Souhaitez-vous une estimation pour une date précise ?
+Oui, il existe des réductions pour les groupes. Merci de préciser le nombre de personnes.
+Nos services incluent la location du terrain, l'accès aux vestiaires et le prêt de ballons.
+Pour annuler une réservation, merci de préciser la date et l'heure concernées.
+Vous pouvez modifier votre réservation en nous indiquant la nouvelle date et heure souhaitées.
+En cas d'empêchement, contactez-nous pour trouver une solution.
+Vous pouvez contacter le support via notre formulaire de contact ou par téléphone.
+Nous acceptons les paiements en espèces, carte bancaire et virement.
+Oui, il est possible de réserver pour un groupe. Merci de préciser le nombre de joueurs.
+Certains terrains sont couverts, d'autres non. Voulez-vous un terrain couvert ?
+Nous proposons des équipements comme ballons, chasubles, vestiaires, etc.
+Je suis désolé, je n'ai pas compris votre demande. Pouvez-vous reformuler ? 
