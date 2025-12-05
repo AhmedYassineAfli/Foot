@@ -1,4 +1,5 @@
 <?php
+session_start();
 require_once('config/db.php');
 
 try {
@@ -23,13 +24,13 @@ try {
             // Vérifier si l'email existe déjà
             $stmt = $conn->prepare("SELECT COUNT(*) FROM client WHERE email = :email");
             $stmt->execute([':email' => $email]);
-            
+
             if ($stmt->fetchColumn() > 0) {
                 $errorMessage = "Cet email est déjà utilisé";
             } else {
                 // Hacher le mot de passe
                 $hashedPassword = password_hash($password, PASSWORD_DEFAULT);
-                
+
                 // Insérer le nouvel utilisateur
                 $stmt = $conn->prepare("INSERT INTO client (firstname, lastname, email, password, telephone) VALUES (:firstname, :lastname, :email, :password, :telephone)");
                 $stmt->execute([

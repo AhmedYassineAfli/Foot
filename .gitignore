@@ -1,0 +1,40 @@
+# Fichiers et dossiers à ignorer pour Git
+
+# Vendor (Composer dependencies)
+vendor/
+composer.phar
+
+# Configuration sensible
+config/db.php
+footreservationbot-*.json
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.cache
+
+# Images uploadées (optionnel - décommenter si nécessaire)
+# images/uploads/
+# img/uploads/
+
+# Fichiers de session PHP
+sessions/
+
+# Node modules (si vous utilisez npm)
+node_modules/
+
+# Fichiers de base de données (backup)
+*.sql.backup
+*.sql~
